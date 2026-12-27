@@ -1,0 +1,11 @@
+# CLAUDE.md
+
+Animation Studio: animation work for WUUF's mascot, Wuufy. Personal project (GitHub `northpr`, Plane `ANIMES`).
+
+- Read `README.md` for the status and `docs/CHARACTER.md` before drawing or generating anything with Wuufy.
+- The first card is built in `northpr/wuuf-configurator` (ticket WUUF-30). That repo's rules apply there, including its production safety rules.
+- Anything a customer sees needs the owner's yes before it goes out. Claude never sends cards or messages to customers.
+- New Wuufy art always starts from the real references in `art/wuufy/refs/`. Never from a text-only prompt.
+- No secrets in this repo. No customer names or messages in files, tests or screenshots; use made-up names.
+- No em dashes or en dashes in copy, docs or commit messages.
+- Branches are named after the ticket (`animes-2-short-slug`). No direct commits to `main` after the first one.
