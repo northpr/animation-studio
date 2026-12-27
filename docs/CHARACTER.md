@@ -38,7 +38,7 @@ Other dogs in the same house style. Each has one approved master drawing (standi
 | Sunny | The brand's golden retriever | Golden #F9B429 | Orange #E4632B | `art/sunny/` |
 | Niji | Chocolate dapple dachshund | Browns only, no grey: chocolate #6B3E27, dark #4A2713, light #8A5A3C, small tan points #C98A4B. Dapple on the head and ear, plain body. | Orange #E4632B | `art/cast/niji/` |
 | Kumo | Large cream goldendoodle | Warm cream #F3E2B8, ears #E2C88F, black nose. Coat shown by a scalloped outline. Drawn larger than Sunny in a scene. | Purple #7C5CBF | `art/cast/kumo/` |
-| Nyla | Black and tan dachshund | Dark charcoal #2E2A2B (not pure black, so the outline still reads), small tan points #C98A4B. Eyes drawn in light cream #F0C98E, because black eyes vanish on a dark coat. Same build and pose as Niji. | Not decided | `art/cast/nyla/` |
+| Nyla | Black and tan dachshund | Dark charcoal #2E2A2B (not pure black, so the outline still reads), small tan points #C98A4B. Eyes drawn in light cream #F0C98E, because black eyes vanish on a dark coat. Same build and pose as Niji. | Teal #1FA39A | `art/cast/nyla/` |
 
 All approved by the owner on 2026-12-28. Nyla was drawn without a photo, as a recolour of Niji's master. Sunny and Niji share the orange bandana; revisit the shade only if they appear in one scene.
 
