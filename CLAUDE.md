@@ -6,6 +6,7 @@ Animation Studio: animation work for WUUF's mascot, Sunny. Personal project (Git
 - The first card is built in `northpr/wuuf-configurator` (ticket WUUF-30). That repo's rules apply there, including its production safety rules.
 - Anything a customer sees needs the owner's yes before it goes out. Claude never sends cards or messages to customers.
 - New Sunny art always starts from the real references in `art/sunny/refs/`. Never from a text-only prompt.
+- Before drawing, writing copy or building a scene, read the three style docs: `docs/STYLE.md` (WUUF colours, type, shapes, voice), `docs/CHARACTER.md` (the dogs) and `docs/MOTION.md`. When the owner decides something new about style, write it into the matching doc in the same session.
 - Fun and lively is the default, not an extra: every card, scene and character follows `docs/MOTION.md` (idle motion, a living scene, animated entrances, an answer to every tap) without being asked.
 - No secrets in this repo. No customer names or messages in files, tests or screenshots; use made-up names.
 - No em dashes or en dashes in copy, docs or commit messages.
