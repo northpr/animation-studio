@@ -9,3 +9,6 @@ __pycache__/
 outputs/
 .claude/worktrees/
 .claude/settings.local.json
+
+# The owner's own dog photos: local only until he says they may be public
+art/cast/photos/
