@@ -1,11 +1,11 @@
-# Card v1: a letter from Wuufy
+# Card v1: a letter from Sunny
 
 A personal greeting card as a web page. The owner sends each link by hand in an Instagram DM. Full record: Plane WUUF-30 (decisions, council, contract) and ANIMES-1.
 
 ## What the customer sees
 
-1. Gate: a name tag "ถึง {name}", from Wuufy and the WUUF team, a button to open.
-2. Scene (three.js with flat 2D art): the name as fireworks, Wuufy runs in with a letter, drops it and waves.
+1. Gate: a name tag "ถึง {name}", from Sunny and the WUUF team, a button to open.
+2. Scene (three.js with flat 2D art): the name as fireworks, Sunny runs in with a letter, drops it and waves.
 3. Final card: the letter, a coupon code, a button to the shop. The code goes into the cart by itself.
 
 The gate and the final card are plain HTML. The scene is a layer on top. If WebGL is missing or slow, the card skips to the final screen.
@@ -31,5 +31,5 @@ The owner's reference is https://christmas-card.tenxor.sh/ (by Capy Studio by Te
 
 ## Later
 
-- A real 3D Wuufy: image-to-3D and auto-rigging services exist for four-legged characters, but flat cartoon art needs cleanup, and the outline look needs a toon material plus an outline pass. Estimated 3 to 6 weeks.
+- A real 3D Sunny: image-to-3D and auto-rigging services exist for four-legged characters, but flat cartoon art needs cleanup, and the outline look needs a toon material plus an outline pass. Estimated 3 to 6 weeks.
 - Spoken name, music, a form to make a card for a friend, more occasions.
