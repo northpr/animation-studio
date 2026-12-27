@@ -20,9 +20,8 @@ The first piece, a personal greeting card page, is being built inside the storef
 | `art/card-v1/` | The approved art sheet for the first card. |
 | `docs/CHARACTER.md` | Who Wuufy is and how to draw new poses. |
 | `docs/CARD-V1.md` | What the first card does and how the example that inspired it is built. |
+| `docs/ROADMAP.md` | The six milestones, from the first 2.5D card to the full 3D experience. |
 
 ## Next
 
-1. First card live on the storefront.
-2. Move the card here, with its own site, when the owner says so.
-3. More occasions, Wuufy motion on storefront pages, clips for Reels, a real 3D Wuufy.
+See `docs/ROADMAP.md`. In short: the first card ships as 2D art in a 2.5D scene, then Wuufy becomes a puppet, then a 3D character in a 3D world, and in the end a voiced, playable card like the reference.

@@ -8,4 +8,5 @@ Animation Studio: animation work for WUUF's mascot, Wuufy. Personal project (Git
 - New Wuufy art always starts from the real references in `art/wuufy/refs/`. Never from a text-only prompt.
 - No secrets in this repo. No customer names or messages in files, tests or screenshots; use made-up names.
 - No em dashes or en dashes in copy, docs or commit messages.
-- Branches are named after the ticket (`animes-2-short-slug`). No direct commits to `main` after the first one.
+- While the repo holds only docs and art, a change may go to `main` with the owner's yes. App code goes through a ticket branch (`animes-2-short-slug`) and a pull request.
+- This repo is meant to be public: write every file as if strangers read it.
