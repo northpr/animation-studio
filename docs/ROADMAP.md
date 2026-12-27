@@ -1,6 +1,10 @@
 # Roadmap
 
-Where this is going: a card you open and step into. A small 3D world, Wuufy alive in it, greeting you by name, with a letter and a gift at the end. The reference the owner picked on 2026-12-27 is a 3D Christmas card site of that kind (see `docs/CARD-V1.md` for how it is built).
+Where this is going: a card you open and step into. A small 3D world, Wuufy alive in it, greeting you by name, with a letter and a gift at the end. The reference the owner picked on 2026-12-27 is this 3D Christmas card:
+
+**https://christmas-card.tenxor.sh/** (by Capy Studio by Tenxor)
+
+That is the level M6 aims for, in WUUF's own style and with Wuufy, not a copy. See `docs/CARD-V1.md` for how it is built.
 
 How we get there: start flat, ship early, and add one dimension at a time. The first version is 2D art in a 2.5D scene. Each milestone is something a customer can open, and each one keeps working on a slow phone.
 

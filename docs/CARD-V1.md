@@ -21,7 +21,7 @@ The gate and the final card are plain HTML. The scene is a layer on top. If WebG
 
 ## How the example that inspired it is built
 
-The owner's reference was a 3D Christmas card site. From its public files:
+The owner's reference is https://christmas-card.tenxor.sh/ (by Capy Studio by Tenxor), a 3D Christmas card. What we learned from its public files, as notes for our own build:
 
 - The mascot is a rigged 3D model with 35 bones and no stored animations. Every pose is code that turns bones with sine waves. A light model is served to phones.
 - The inked, painted look is a custom shader pipeline, not a stock three.js material.
