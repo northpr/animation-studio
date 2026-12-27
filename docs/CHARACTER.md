@@ -28,3 +28,23 @@ The generator and the house styles live in the admin repo (`wuuf-ui/main/tools/g
 ## Fonts
 
 Text next to Wuufy uses the storefront's font, IBM Plex Sans Thai (owner decision 2026-12-27), including text drawn as particles.
+
+## The cast
+
+Other dogs in the same house style. Each has one approved master drawing (standing, side view, facing right); every other pose and every puppet part is made from that master.
+
+| Dog | Who | Colours | Bandana | Files |
+|---|---|---|---|---|
+| Wuufy | The brand's golden retriever | Golden #F9B429 | Orange #E4632B | `art/wuufy/` |
+| Niji | Chocolate dapple dachshund | Browns only, no grey: chocolate #6B3E27, dark #4A2713, light #8A5A3C, small tan points #C98A4B. Dapple on the head and ear, plain body. | Orange #E4632B | `art/cast/niji/` |
+| Kumo | Large cream goldendoodle | Warm cream #F3E2B8, ears #E2C88F, black nose. Coat shown by a scalloped outline. Drawn larger than Wuufy in a scene. | Purple #7C5CBF | `art/cast/kumo/` |
+| Nyla | Black dachshund | Not drawn yet | Not decided | |
+
+Approved by the owner on 2026-12-28. Wuufy and Niji share the orange bandana; revisit the shade only if they appear in one scene.
+
+What we learned making them:
+
+- Put one dog per reference photo. A photo with two dogs makes the model mix their markings, so crop first.
+- Say where markings go and where they must not go. Without that the model spreads patches over the whole body.
+- An "add only this" edit still redraws details. Write "reproduce image 1 exactly, change nothing else", and compare every result with the master.
+- The owner's photos of his dogs stay local (`art/cast/photos/` is ignored by git).
