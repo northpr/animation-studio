@@ -18,9 +18,33 @@ Owner's rule, 2026-12-28: every card, scene and character is lively as a matter 
 - Random intervals and slightly different speeds, so loops never look mechanical.
 - Fast when happy: the tail wags faster when something good happens.
 
+## Move like a real dog
+
+A happy dog is busy even when it sits. These are the motions every dog of ours can play, and what each one says. Use two or three at a time, never all of them.
+
+| Motion | How it looks | When |
+|---|---|---|
+| Pant | Mouth open, the tongue swings and bobs with fast, small breaths; the chest moves with it | Happy, after a run, waiting |
+| Head tilt | The head leans to one side and holds for a moment, ears follow late | Curious, listening, looking at the viewer |
+| Look | The head turns to a thing, then back to the viewer | Showing what matters: "this is for you" |
+| Ear twitch | One ear flicks, alone and at random | Idle, a sound |
+| Ears up, ears back | Up when alert, back and low when shy or sorry | A beat changes mood |
+| Wag | From the base; slow when calm, fast and wide when excited; the whole rear joins in at full joy | Always some, more on good moments |
+| Wiggle | A quick shake from the shoulders to the tail | Arriving, cannot wait |
+| Play bow | Front down, rear up, tail high | Inviting the viewer to act |
+| Sniff | Nose down, small quick moves | Finding or checking a thing |
+| Settle | Sits or lies down with a small bounce, a breath out | The story rests |
+
+Rules for these:
+- The head leads, the body follows, the ears and tail arrive last.
+- Nothing loops at one fixed speed: vary the timing a little each round.
+- The tongue and the ears never stop completely while the dog is awake.
+- A motion needs its part. No tongue part, no pant: say so on the ticket and do not fake it by moving the whole picture.
+
 ## How we build it
 
-- Draw characters in parts (body, head, tail, ears, paws, eyelids) so code can move each one. One flat picture cannot wag.
+- Draw characters in parts (body, head, tongue, tail, ears, paws, eyelids) so code can move each one. One flat picture cannot wag. Every dog is cut into the same parts with the same names, so one motion works for all of them.
+- Motions belong to the character, places to the scene, the order to the story: see `SCENE.md`.
 - Drive motion in code: sine waves for idle loops, springs or tweens for moments, small particle bursts for celebrations. No new library just for motion.
 - Small details can be drawn in code over the art (a blink is a patch and an arc).
 

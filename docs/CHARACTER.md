@@ -25,6 +25,18 @@ The owner named the mascot Sunny on 2026-12-28. For one day before that it was c
 
 The generator and the house styles live in the admin repo (`wuuf-ui/main/tools/gemini/` and `content_gen/brand/original-wuuf/gen.py`). A draft costs about 2.5 THB. Keep drafts local; do not upload them to the production bucket without the owner's yes.
 
+## How to cut a pose into parts
+
+For the puppet (`MOTION.md`), a pose is cut into parts that code can move: body, head, tongue, ears, tail, paws. What a test on the sitting pose showed (ANIMES-3, 2026-12-28):
+
+- **Edit the approved pose in place.** Attach the pose and ask for the same picture with one change: "reproduce image 1 exactly, change only this: remove the head and draw the neck and bandana complete behind it". One edit per part: no tongue, no head, no tail, no ear. These come back in the same place and scale, so the parts stack back into the pose.
+- **Do not ask for a part drawn alone.** A head or a tail on an empty background comes back in another direction, scale and style. Four of four were unusable.
+- **Fix the colours.** Edits come back a little darker. Snap them to the pose's flat colours.
+- **Build in overlap.** Parts cut edge to edge show a seam once they turn more than about 5 degrees. Ask for the head with the neck drawn a little further down, and the ear and the tongue root drawn a little further in, so the hidden part covers the turn.
+- **Save a rig file** beside the parts: each part's pivot point and the drawing order. Every part sits on the same canvas as the pose.
+- Every dog is cut into the same parts with the same names.
+- The black outline almost disappears on the night blue. On dark scenes give the dog a light border.
+
 ## Fonts
 
 Text next to Sunny uses the storefront's font, IBM Plex Sans Thai (owner decision 2026-12-27), including text drawn as particles.
