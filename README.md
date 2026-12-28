@@ -4,23 +4,43 @@ Animation work for WUUF's mascot, Sunny: greeting cards, motion on storefront pa
 
 Tickets: Plane project `ANIMES` (workspace `north`).
 
-## Status (2026-12-27)
+## Status (2026-12-28)
 
-This repo holds the character art and the notes. There is no app code here yet.
+This repo holds the character art, the sound notes and the standards. There is no app code here yet.
 
-The first piece, a personal greeting card page, is being built inside the storefront repo (`northpr/wuuf-configurator`, branch `wuuf-30-greeting-card`, page `/card`, ticket WUUF-30, mirrored as ANIMES-1). It ships from the storefront first. Its code is kept in one template, one stylesheet, `app/static/js/card/` and one art folder so it can be lifted into this repo later.
+The first piece is a personal greeting card, the page `/card` in the storefront repo (`northpr/wuuf-configurator`). Its code is kept in one template, one stylesheet, `app/static/js/card/`, one art folder and one sound folder, so it can be lifted into this repo later.
+
+| Step | Ticket | State |
+|---|---|---|
+| Card v1: name as fireworks, Sunny, a letter, a coupon | WUUF-30, ANIMES-1 | On the storefront's `dev` branch |
+| v1.1: living background, envelope | ANIMES-2 | On `dev` |
+| v1.2: the letter comes out, Sunny holds it, the paper flips to the gift | ANIMES-6 | On `dev` |
+| Sound: one music loop, three effects, a mute button | ANIMES-5 | On `dev` |
+| v1.3: the story in order (Sunny arrives, drops the envelope, the tap opens it) | ANIMES-8 | Being built |
+| Sunny as a puppet: tongue, head, ears, tail move apart | ANIMES-3 | Next. A parts test on the sitting pose is done |
+| The cast in the card: Niji, Kumo, Nyla | ANIMES-4 | After the puppet. Masters approved |
+| A character per best-selling breed | ANIMES-7 | Later |
+
+Nothing above is on the production site until the owner releases it.
+
+From 2026-12-28 this work is planned from a session opened in this repo. Shop work stays with the WUUF workspace.
 
 ## What is here
 
 | Path | What |
 |---|---|
-| `art/sunny/refs/` | The brand's real golden retriever (logo run pose, play bow). Every new drawing starts from these. |
-| `art/sunny/poses/` | Sunny drafts the owner approved on 2026-12-27: run, run with letter, wave, sit, jump. |
-| `art/sunny/first-sheet-2026-12-27.jpg` | The first sheet of 11 drafts with the two references. |
-| `art/card-v1/` | The approved art sheet for the first card. |
-| `docs/CHARACTER.md` | Who Sunny is and how to draw new poses. |
+| `docs/STYLE.md` | WUUF's colours, type, shapes and voice. |
+| `docs/CHARACTER.md` | Sunny and the cast, how to draw new poses and how to cut a pose into parts. |
+| `docs/MOTION.md` | Fun and lively by default, and how a real dog moves. |
+| `docs/SCENE.md` | Character, scene and story as three layers built apart. |
+| `docs/STORY.md` | One small story per piece: the beats, the beat sheet, the storyboard. |
 | `docs/CARD-V1.md` | What the first card does and how the example that inspired it is built. |
 | `docs/ROADMAP.md` | The six milestones, from the first 2.5D card to the full 3D experience. |
+| `art/sunny/refs/` | The brand's real golden retriever (logo run pose, play bow). Every new drawing starts from these. |
+| `art/sunny/poses/` | Sunny poses the owner approved: run, run with letter, wave, sit, jump. |
+| `art/cast/` | The approved masters of Niji, Kumo and Nyla. |
+| `art/card-v1/` | The approved art sheet for the first card. |
+| `art/*/outputs/` | Drafts and tests. Local only, ignored by git. |
 
 ## Next
 
