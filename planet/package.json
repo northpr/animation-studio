@@ -11,7 +11,8 @@
     "card": "node build.mjs",
     "sample": "node build.mjs",
     "samples": "node cards.mjs",
-    "check": "node checks/play.mjs"
+    "check": "node checks/play.mjs",
+    "check:rules": "node checks/rules.mjs"
   },
   "dependencies": {
     "@gltf-transform/core": "^4.5.1",

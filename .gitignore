@@ -14,7 +14,10 @@ outputs/
 art/cast/photos/
 
 # The planet card: private pets and models, build output, packed files
-planet/private/
-planet/out/
+private/
+out/
 planet/.cache/
 planet/model-kit/work/
+# real letters: only the made-up samples of planet/cards/ are tracked
+planet/cards/*
+!planet/cards/sample*.json

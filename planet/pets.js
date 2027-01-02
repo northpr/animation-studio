@@ -21,5 +21,9 @@ const OWN={
 }
 export const PRIVATE=path.resolve(process.env.PLANET_PRIVATE||path.join(import.meta.dirname,'private'))
 // private/pets.json: {"pets":{"<key>":{...}},"defaults":{"<role>":"<key>"}} ; defaults: who takes a role (hero, friend, keeper, waits) when a card does not say
-const file=path.join(PRIVATE,'pets.json'),more=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{}
-export const PETS={...OWN,...more.pets},DEFAULTS=more.defaults||{}
+// Nothing private is read until usePrivate(): build.mjs calls it for a real card only, never for a sample
+export const PETS={...OWN},DEFAULTS={},isPet=k=>Object.hasOwn(PETS,k),isOwn=k=>Object.hasOwn(OWN,k)
+export let privateOn=false
+export function usePrivate(){const file=path.join(PRIVATE,'pets.json'),more=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{}
+  const taken=Object.keys(more.pets||{}).filter(isOwn);if(taken.length)throw Error(`private pets.json: "${taken.join('", "')}" is a public pet, give yours another key`)
+  Object.assign(PETS,more.pets);Object.assign(DEFAULTS,more.defaults);privateOn=true}

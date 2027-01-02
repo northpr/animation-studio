@@ -49,7 +49,7 @@ export default{
   L.gatePost=[mk(GATE,.192,{h:.9,r:.17,lift:.7}),mk(GATE,-.192,{h:.9,r:.17,lift:.7})]
   L.gateLeaf=[mk(GATE,.170,{h:.35,yaw:1.15,open:1,auto:.75}),mk(GATE,-.170,{h:.35,yaw:Math.PI-1.15,open:-1,auto:.75})]
   L.fence=[[GATE,.318],[GATE-.02,.516,.12],[GATE,-.318],[GATE-.02,-.516,-.12],[3.52,.36,.5],[3.44,.55,.9],[3.52,-.36,-.5],[3.44,-.55,-.9],[4.87,.30,HALF],[5.075,.30,HALF],[5.28,.30,HALF]].map(([t,s,yaw=0])=>mk(t,s,{yaw,h:.3,r:.30,shade:[1.35,.28]}))
-  // the 13 tall flowers that open, at the same places as the lanterns in the snow, moved where the park stands in their way
+  // the 13 tall flowers that open, at set places along the path, moved where the park stands in their way
   L.light=[[.20,.255,1],[.60,-.24],[1.02,.24],[1.76,-.365],[1.86,.24],[2.50,-.22],...(this.soft?[[3.02,.36],[3.02,-.36]]:[[2.90,.27],[2.90,-.27]]),[3.78,-.24],[4.25,.24],[4.75,-.24],[5.45,.24],[5.80,-.24]].map(([t,s,l])=>mk(t,s,{h:1.2,r:.15,lit:l||0,lift:.7,auto:1.42}))
   // along the way
   L.hydrant=[mk(.50,.20,{h:.35,r:.2,yaw:.5,auto:.75})]

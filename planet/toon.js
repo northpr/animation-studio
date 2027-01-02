@@ -1,5 +1,5 @@
 // The dogs' look (from the cast viewer), widened for a round world: flat colour, one soft shadow step, an even dark line.
-// Dogs bend with the ground: every point drops by what the planet drops below it, so front and hind paws both touch the snow.
+// Dogs bend with the ground: every point drops by what the planet drops below it, so front and hind paws both touch the ground.
 import * as THREE from 'three'
 const N=v=>v.replace('#if defined ( USE_ENVMAP ) || defined ( USE_SKINNING )','#if 1')   // normals in the vertex stage always
 export const LIGHT={value:new THREE.Vector3(-.42,.74,.52).normalize()}

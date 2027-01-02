@@ -1,4 +1,4 @@
-// The story (BEATS.md), told on the planet of world.js by the dogs of cast.js.
+// The story, told on the planet of world.js by the dogs of cast.js.
 import * as THREE from 'three'
 import {GLTFLoader} from 'three/examples/jsm/loaders/GLTFLoader.js'
 import {MeshoptDecoder} from 'meshoptimizer/decoder'
@@ -676,7 +676,7 @@ function family(){if(KID)return family5();const m=MAN,o=others(m).sort((a,b)=>a.
 function family5(){const m=MAN,k=KID,o=folk.slice().sort((a,b)=>a.tall-b.tall),w=(o[0].rad+k.rad)*1.06/R,x=[-w*.52,w*.48],y=[(m.rad*.80+o[2].rad*1.08+.13)/R,-(m.rad*.80+o[1].rad*1.08+.13)/R],wide=d=>Math.max(d.rad*1.5,d.rad*.9+.24)/R,lo=y[1]-wide(o[1]),hi=y[0]+wide(o[2]);return{front:o[0],at:new Map([[m,at(3.05,0)],[o[0],at(2.90,x[0])],[k,at(2.925,x[1])],[o[2],at(2.985,y[0])],[o[1],at(2.985,y[1])]]),l:[...dogs].sort((a,b)=>a.tall-b.tall),mid:(lo+hi)/2,half:(hi-lo)/2*R}}
 // ---------------------------------------------------------------- frame
 // two quality levels, chosen by how long frames really take. It starts light, steps up when frames are quick, down when they are not.
-// light: pixel ratio 1.25, a third of the snow, dark lines on the dogs and on what is near. full: up to 2, all snow, all lines.
+// light: pixel ratio 1.25, a third of what falls, dark lines on the dogs and on what is near. full: up to 2, all that falls, all lines.
 const want=/q=(light|full)/.exec(location.hash)?.[1],top=Math.min(devicePixelRatio||1,2),Q={level:want==='full'?1:0,fixed:!!want,k:0,pr:1,n:0,slow:0,quick:0,ups:0,rest:0,log:[]};Q.k=Q.level;Q.pr=Q.level?top:Math.min(top,1.25)
 function level(l){Q.level=l;Q.pr=l?top:Math.min(top,1.25);if(l)Q.ups++;else Q.rest=T+12;Q.log.push((l?'full ':'light ')+T.toFixed(1));pr()}
 function judge(g){if(Q.fixed||T<.4||g>400)return;Q.n++;if(g>22)Q.slow++;if(g<19)Q.quick++;if(Q.n<45)return

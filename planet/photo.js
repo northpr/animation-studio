@@ -6,7 +6,7 @@ const paw=(c,x,y,k,a,col)=>{c.save();c.translate(x,y);c.rotate(a);c.scale(k,k);c
 const box=(c,x,y,w,h,r)=>{c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
 // words of its own (a quiet card): on one line when it stays large, else on two, broken at a space if there is one
 export function twoLines(t,keep,wide){if(wide(t)<=1.18)return[t];const w=cut(t,keep);let best=[t],b=1e9;for(let i=1;i<w.length;i++){const l=[w.slice(0,i).join('').trimEnd(),w.slice(i).join('')],c=Math.max(...l.map(wide))*(/ $/.test(w[i-1])?.75:1);if(c<b){b=c;best=l}}return best}
-export async function card(pic,names,own){const fam='Plex, "IBM Plex Sans Thai", "Noto Sans Thai", Thonburi, sans-serif';try{await document.fonts.load('700 90px Plex','Happy กขค')}catch(_){}
+export async function card(pic,names,own){const fam='PlanetSansThai, "IBM Plex Sans Thai", "Noto Sans Thai", Thonburi, sans-serif';try{await document.fonts.load('700 90px PlanetSansThai','Happy กขค')}catch(_){}
   const o=document.createElement('canvas');o.width=W;o.height=H;const c=o.getContext('2d');c.fillStyle=own?'#EBC48E':'#E4632B';c.fillRect(0,0,W,H);for(let i=0;i<60;i++)paw(c,(i*197)%W+20,Math.floor(i/6)*200+((i%2)*90)+40,2.1,(i%5-2)*.35,own?'#E3B87D':'#D2551F')
   // the print: cream, dark line, hard shadow
   box(c,40,64,1000,1800,44);c.fillStyle=INK;c.fill();box(c,40,50,1000,1800,44);c.fillStyle=PAPER;c.fill();c.lineWidth=9;c.strokeStyle=INK;c.stroke()

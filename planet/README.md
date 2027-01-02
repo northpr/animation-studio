@@ -18,11 +18,14 @@ Needs Node 22 or newer and Google Chrome (it takes the picture shown to phones w
     npm run sample                                             # letter.json -> out/sample/
     npm run card -- --card cards/sample.json --out out/pudding  # one card, only into that folder
     npm run samples                                            # every card of cards/ -> out/cards/<name>/
-    node cards.mjs --cards <folder> --out <folder> [name..]    # every *.json of a folder
+    node cards.mjs [theme] --cards <folder> --out <folder> [name..]  # every *.json of a folder
+    node build.mjs [theme] --card <file> --out <folder>             # what `npm run card` runs
+
+The theme is a file of `themes/`, `park` when left out.
 
 Each card folder gets `planet-park.html` (one file, opens without a server) and `dist-park/` (for hosting: the loader paints first, the big parts are separate files; needs a web server). Hosted files carry a hash of their content in the name, only `index.html` does not, so put `index.html` online last. The page uses no inline `style` attributes; the build stops if one slips in.
 
-A real letter never goes into `cards/` or `letter.json`. Keep it and its build in `private/`, which git ignores.
+A real letter never goes into `letter.json`. Keep it and its build in `private/`, which git ignores; git also ignores everything in `cards/` but `sample*.json`.
 
 ## The card file
 
@@ -30,14 +33,14 @@ A real letter never goes into `cards/` or `letter.json`. Keep it and its build i
 |---|---|
 | `to`, `from` | Top and bottom of the letter. |
 | `letter` | A list of paragraphs (or one string). Needed. |
-| `reader` | Who reads the letter aloud: a role, a name or a model. Default the one who is steered. |
+| `reader` | Who reads the letter aloud: a role, a name or a model of this card. Default the one who is steered. Anybody else stops the build. |
 | `keep` | Words that must not be broken over two lines. More of them can go in `<out folder>/keep.json`. |
 | `title` | Page title. Default the title of the theme. |
 | `replyTo` | Gives the button "send to <name>" under the group picture. At most 24 letters. |
 | `photos` | 1 to 4 of `{"file": "a.jpg", "caption": "..."}`, paths from the card file. Turned upright, made small, all metadata removed. |
 | `quiet` | `true`: a comfort for somebody whose pet has died. The pet in `waits` is the one it is about. Softer light and voices, no bones, hats, fireworks, confetti or tricks. No `act`, no `with`. |
 | `pictureWords` | Needed with `quiet`: at most 40 letters, under the group picture. |
-| `sample` | `true` marks a made-up card: the page title starts with the Thai word for "sample". |
+| `sample` | `true` marks a made-up card: the page title starts with the Thai word for "sample", and it is built with Niji, Kumo and Sunny only, never the private folder. |
 | `cast` | Who plays, see below. What is left out stays the default. |
 
 ### Cast
@@ -72,7 +75,7 @@ Only Niji, Kumo and Sunny are in git. Any other pet or person lives in `private/
     private/pets.json        {"pets": {"<key>": {...}}, "defaults": {"waits": "<key>"}}
     private/models/<key>.glb
 
-An entry has the same fields as in `pets.js` (`voice` written out in full, JSON has no constants). `defaults` says who takes a role when a card does not. Without the folder, a card that names a private pet stops with "no pet".
+An entry has the same fields as in `pets.js` (`voice` written out in full, JSON has no constants). `defaults` says who takes a role when a card does not. The keys `niji`, `kumo` and `sunny` are taken and refused. Only a real card reads the folder: the sample (no `--card`) and a card with `"sample": true` never do, so what they build is safe to show. Without the folder, a card that names a private pet stops with "no pet".
 
 ## Add a pet
 
@@ -84,6 +87,7 @@ An entry has the same fields as in `pets.js` (`voice` written out in full, JSON 
 
     npm run sample && npm run check                          # plays the sample from start to group picture at 390x844
     node checks/play.mjs out/pudding/planet-park.html --pick Kumo --shots out/check-pudding
+    npm run check:rules                                      # fonts, private folder, ignored files, odd input
 
 It fails on any console error and leaves a picture of each beat. A run takes about a minute and a half. It does not cover quiet cards, people, the ball or change of character; play those by hand. `planet-park.html#q=light` or `#q=full` holds one quality level.
 
@@ -97,11 +101,12 @@ It fails on any console error and leaves a picture of each beat. A run takes abo
 | `themes/` | The dog park: scene, pieces and their Blender scripts (`themes/README.md`). |
 | `models/` | Niji, Kumo, Sunny. |
 | `model-kit/` | The Blender scripts that make them. |
-| `fonts/`, `loader/` | Letters, and the running dogs of the loading screen. |
+| `fonts/`, `loader/` | The font, and the running dogs of the loading screen. |
 
 ## Licences of third party parts
 
-- **IBM Plex Sans Thai** (`fonts/*.woff2`, subsets): SIL Open Font License 1.1, copyright IBM Corp., reserved font name "Plex". Text in `fonts/OFL-plex.txt`, which the build copies to the hosted folder.
-- **Built into the page:** three.js (MIT, its licence comment stays in the bundle) and the meshoptimizer decoder (MIT, copyright Arseny Kapoulkine).
+- **Planet Sans Thai** (`fonts/*.woff2`): subsets of IBM Plex Sans Thai (Medium and Bold), copyright IBM Corp., SIL Open Font License 1.1. Renamed because a changed copy may not use the reserved font name; the outlines are unchanged. Text in `fonts/OFL.txt`.
+- **Built into the page:** three.js (MIT) and the meshoptimizer decoder (MIT, copyright Arseny Kapoulkine).
+- The build writes these licences to `dist-park/THIRD-PARTY.txt` and into a comment of the one-file page.
 - **Build tools only:** esbuild, glTF-Transform, meshoptimizer (MIT), playwright-core (Apache 2.0).
 - Models, pieces, drawings and sounds are made in this project. Sounds are generated in code; there are no audio files. No bought or downloaded models or textures.
