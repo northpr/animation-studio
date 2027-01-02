@@ -1,0 +1,25 @@
+{
+  "name": "planet-card",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "The small planet dog park card: builds one greeting card from a JSON file",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "card": "node build.mjs",
+    "sample": "node build.mjs",
+    "samples": "node cards.mjs",
+    "check": "node checks/play.mjs"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "esbuild": "^0.28.2",
+    "meshoptimizer": "^1.3.0",
+    "three": "^0.188.0",
+    "playwright-core": "1.66.1"
+  }
+}

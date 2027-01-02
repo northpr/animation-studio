@@ -1,0 +1,5 @@
+// Every card of a folder: node cards.mjs [theme] --cards <folder with *.json> --out <folder> [name..] : one folder per card, named as its file. Without --cards: the made-up samples of cards/, into out/cards/
+import fs from 'fs';import path from 'path';import {spawnSync} from 'child_process'
+const a=process.argv.slice(2),o=k=>{const i=a.indexOf(k);return i<0?null:path.resolve(process.env.INIT_CWD||process.cwd(),a.splice(i,2)[1])},from=o('--cards')||path.join(import.meta.dirname,'cards'),to=o('--out')||path.resolve(import.meta.dirname,'out/cards'),theme=a.shift()||'park',only=a;let bad=0
+for(const f of fs.readdirSync(from).filter(f=>f.endsWith('.json')&&f!=='keep.json').sort()){const id=f.replace('.json','');if(only.length&&!only.includes(id))continue;console.log('--',id);const r=spawnSync(process.execPath,[path.join(import.meta.dirname,'build.mjs'),theme,'--card',path.join(from,f),'--out',path.join(to,id)],{stdio:'inherit'});if(r.status){bad++;console.log('!! failed:',id)}}
+process.exit(bad?1:0)
