@@ -6,7 +6,7 @@ Tickets: Plane project `ANIMES` (workspace `north`).
 
 ## Status (2026-12-28)
 
-This repo holds the character art, the sound notes and the standards. There is no app code here yet.
+This repo holds the character art, the sound notes, the standards and the source of the 3D planet card (`planet/`).
 
 The first piece is a personal greeting card, the page `/card` in the storefront repo (`northpr/wuuf-configurator`). Its code is kept in one template, one stylesheet, `app/static/js/card/`, one art folder and one sound folder, so it can be lifted into this repo later.
 
@@ -41,6 +41,9 @@ From 2026-12-28 this work is planned from a session opened in this repo. Shop wo
 | `art/cast/` | The approved masters of Niji, Kumo and Nyla. |
 | `art/card-v1/` | The approved art sheet for the first card. |
 | `art/*/outputs/` | Drafts and tests. Local only, ignored by git. |
+| `planet/` | The 3D "small planet dog park" card: app, theme, models of Niji, Kumo and Sunny, checks. Builds from a fresh clone, see `planet/README.md`. |
+| `planet/model-kit/` | The Blender scripts that make those three dogs. |
+| `planet/private/` | Other pets and their models. Local only, ignored by git. |
 
 ## Next
 

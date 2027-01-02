@@ -12,3 +12,12 @@ outputs/
 
 # The owner's own dog photos: local only until he says they may be public
 art/cast/photos/
+
+# The planet card: private pets and models, build output, packed files
+private/
+out/
+planet/.cache/
+planet/model-kit/work/
+# real letters: only the made-up samples of planet/cards/ are tracked
+planet/cards/*
+!planet/cards/sample*.json
